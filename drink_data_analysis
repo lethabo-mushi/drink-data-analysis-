@@ -1,0 +1,38 @@
+# Drink Data Analysis Project 🍹
+
+import pandas as pd
+
+print("📊 Drink Data Analysis\n")
+
+# Dataset
+data = {
+    "drink": ["Mojito", "Cola", "Lemonade", "Iced Tea", "Coffee", "Beer", "Wine"],
+    "type": ["Cocktail", "Soft Drink", "Soft Drink", "Tea", "Hot Drink", "Alcohol", "Alcohol"],
+    "flavor": ["Minty", "Sweet", "Citrus", "Bitter", "Bitter", "Bitter", "Fruity"],
+    "sweetness": ["Medium", "High", "High", "Low", "Low", "Low", "Medium"],
+    "alcohol": ["Yes", "No", "No", "No", "No", "Yes", "Yes"]
+}
+
+df = pd.DataFrame(data)
+
+# Display dataset
+print("Dataset:\n")
+print(df)
+
+# Analysis 1: Most common flavor
+print("\n🔍 Most common flavor:")
+print(df["flavor"].value_counts())
+
+# Analysis 2: Alcohol vs Non-Alcohol
+print("\n🍺 Alcohol vs Non-Alcohol:")
+print(df["alcohol"].value_counts())
+
+# Analysis 3: Sweetness distribution
+print("\n🍬 Sweetness distribution:")
+print(df["sweetness"].value_counts())
+
+# Insight message
+print("\n📌 Insights:")
+print("- Bitter flavors appear most frequently.")
+print("- There is a balance between alcoholic and non-alcoholic drinks.")
+print("- Low and Medium sweetness drinks are common.")
